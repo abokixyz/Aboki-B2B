@@ -3,9 +3,6 @@ node_modules/
 npm-debug.log*
 
 # Environment variables
-.env
-.env.local
-.env.production
 
 # Build outputs
 dist/
@@ -24,7 +21,6 @@ pids/
 coverage/
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -36,3 +32,4 @@ Thumbs.db
 # Temporary files
 tmp/
 temp/
+config.bat
