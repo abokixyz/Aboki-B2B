@@ -4,8 +4,8 @@
   "description": "Blockchain B2B Platform",
   "main": "src/app.js",
   "scripts": {
-    "dev": "node init && nodemon src/app.js",
-    "start": "node init && node src/app.js",
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
